@@ -1,0 +1,204 @@
+
+Skip to main content
+
+
+S
+Switch teams
+Projects
+Builds
+Extensions
+Members
+Audit log
+Security Scorecard
+Usage & billing
+Team settings
+Visual editor dashboard
+Upgrade
+
+
+Projects
+b18skinclinic
+Switch projects
+
+News
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Support
+Project navigation
+Project overview
+Project configuration
+Deploys
+Preview Servers
+Logs & metrics
+Web security
+Domain management
+Forms
+Blobs
+Deploy detailsYour deploy failed due to an error
+Deploy failed for b18skinclinic
+A failure prevented us from deploying your project.
+Why did it fail?
+Today at 9:45 PM
+
+Production: main@3983751
+
+Retry
+Deploy settings
+Delete deploy
+Deploy log
+Why did it fail?
+
+
+
+
+Maximize log
+
+Loading…
+Analyzing the errors...
+Need more help? Go to Ask Netlify
+
+Retry diagnostics
+Netlify uses AI to analyze and generate solutions to fix deploy failures. It may not always understand the full context or produce a reliable, accurate answer. To learn more, please refer to our docs.
+
+Did you find this helpful? Your feedback helps improve this feature.
+
+
+
+Initializing
+Complete
+Building
+Failed
+9:46:11 PM: Netlify Build                                                 
+9:46:11 PM: ────────────────────────────────────────────────────────────────
+9:46:11 PM: ​
+9:46:11 PM: ❯ Version
+9:46:11 PM:   @netlify/build 35.11.2
+9:46:11 PM: ​
+9:46:11 PM: ❯ Flags
+9:46:11 PM:   accountId: 69d52d8f42890c152cedf93e
+9:46:11 PM:   baseRelDir: true
+9:46:11 PM:   buildId: 69d52dbc4acdea16d0b703d4
+9:46:11 PM:   deployId: 69d52dbc4acdea16d0b703d6
+9:46:11 PM:   packagePath: artifacts/b18-skin-clinic
+9:46:11 PM: ​
+9:46:11 PM: ❯ Current directory
+9:46:11 PM:   /opt/build/repo
+9:46:11 PM: ​
+9:46:11 PM: ❯ Config file
+9:46:11 PM:   No config file was defined: using default values.
+9:46:11 PM: ​
+9:46:11 PM: ❯ Context
+9:46:11 PM:   production
+9:46:11 PM: ​
+9:46:11 PM: Build command from Netlify app                                
+9:46:11 PM: ────────────────────────────────────────────────────────────────
+9:46:11 PM: ​
+9:46:11 PM: $ pnpm --filter @workspace/b18-skin-clinic... run build
+9:46:12 PM: Scope: 2 of 9 workspace projects
+9:46:12 PM: artifacts/b18-skin-clinic build$ vite build --config vite.config.ts
+9:46:12 PM: artifacts/b18-skin-clinic build: failed to load config from /opt/build/repo/artifacts/b18-skin-clinic/vite.config.ts
+9:46:12 PM: artifacts/b18-skin-clinic build: error during build:
+9:46:12 PM: artifacts/b18-skin-clinic build: Error: PORT environment variable is required but was not provided.
+9:46:12 PM: artifacts/b18-skin-clinic build:     at file:///opt/build/repo/artifacts/b18-skin-clinic/node_modules/.vite-temp/vite.config.ts.timestamp-1775578572483-bf83fea24d684.mjs:10:9
+9:46:12 PM: artifacts/b18-skin-clinic build:     at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+9:46:12 PM: artifacts/b18-skin-clinic build:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+9:46:12 PM: artifacts/b18-skin-clinic build:     at async loadConfigFromBundledFile (file:///opt/build/repo/node_modules/.pnpm/vite@7.3.1_@types+node@25.3.5_jiti@2.6.1_lightningcss@1.31.1_tsx@4.21.0_yaml@2.8.2/node_modules/vite/dist/node/chunks/config.js:35909:12)
+9:46:12 PM: artifacts/b18-skin-clinic build:     at async bundleAndLoadConfigFile (file:///opt/build/repo/node_modules/.pnpm/vite@7.3.1_@types+node@25.3.5_jiti@2.6.1_lightningcss@1.31.1_tsx@4.21.0_yaml@2.8.2/node_modules/vite/dist/node/chunks/config.js:35797:17)
+9:46:12 PM: artifacts/b18-skin-clinic build:     at async loadConfigFromFile (file:///opt/build/repo/node_modules/.pnpm/vite@7.3.1_@types+node@25.3.5_jiti@2.6.1_lightningcss@1.31.1_tsx@4.21.0_yaml@2.8.2/node_modules/vite/dist/node/chunks/config.js:35764:42)
+9:46:12 PM: artifacts/b18-skin-clinic build:     at async resolveConfig (file:///opt/build/repo/node_modules/.pnpm/vite@7.3.1_@types+node@25.3.5_jiti@2.6.1_lightningcss@1.31.1_tsx@4.21.0_yaml@2.8.2/node_modules/vite/dist/node/chunks/config.js:35413:22)
+9:46:12 PM: artifacts/b18-skin-clinic build:     at async createBuilder (file:///opt/build/repo/node_modules/.pnpm/vite@7.3.1_@types+node@25.3.5_jiti@2.6.1_lightningcss@1.31.1_tsx@4.21.0_yaml@2.8.2/node_modules/vite/dist/node/chunks/config.js:33875:19)
+9:46:12 PM: artifacts/b18-skin-clinic build:     at async CAC.<anonymous> (file:///opt/build/repo/node_modules/.pnpm/vite@7.3.1_@types+node@25.3.5_jiti@2.6.1_lightningcss@1.31.1_tsx@4.21.0_yaml@2.8.2/node_modules/vite/dist/node/cli.js:629:10)
+9:46:12 PM: artifacts/b18-skin-clinic build: Failed
+9:46:12 PM: /opt/build/repo/artifacts/b18-skin-clinic:
+9:46:12 PM:  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @workspace/b18-skin-clinic@0.0.0 build: `vite build --config vite.config.ts`
+9:46:12 PM: Exit status 1
+9:46:12 PM: ​
+9:46:12 PM: "build.command" failed                                        
+9:46:12 PM: ────────────────────────────────────────────────────────────────
+9:46:12 PM: ​
+9:46:12 PM:   Error message
+9:46:12 PM:   Command failed with exit code 1: pnpm --filter @workspace/b18-skin-clinic... run build (https://ntl.fyi/exit-code-1)
+9:46:12 PM: ​
+9:46:12 PM:   Error location
+9:46:12 PM:   In Build command from Netlify app:
+9:46:12 PM:   pnpm --filter @workspace/b18-skin-clinic... run build
+9:46:12 PM: ​
+9:46:12 PM:   Resolved config
+9:46:12 PM:   build:
+9:46:12 PM:     command: pnpm --filter @workspace/b18-skin-clinic... run build
+9:46:12 PM:     commandOrigin: ui
+9:46:12 PM:     publish: /opt/build/repo/artifacts/b18-skin-clinic/dist
+9:46:12 PM:     publishOrigin: ui
+9:46:12 PM: Build failed due to a user error: Build script returned non-zero exit code: 2
+9:46:13 PM: Failed during stage 'building site': Build script returned non-zero exit code: 2 (https://ntl.fyi/exit-code-2)
+9:46:13 PM: Failing build: Failed to build site
+9:46:13 PM: Finished processing build request in 15.405s
+Deploying
+Skipped
+Cleanup
+Skipped
+Post-processing
+Skipped
+Docs
+Pricing
+Support
+Blog
+Changelog
+Terms
+© 2026 Netlify
+
