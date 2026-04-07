@@ -9,6 +9,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Services from "@/components/Services";
 import Testimonials from "@/components/Testimonials";
+import InstagramFeed from "@/components/InstagramFeed";
 import Appointment from "@/components/Appointment";
 import Location from "@/components/Location";
 import Footer from "@/components/Footer";
@@ -25,6 +26,7 @@ function Home() {
         <About />
         <Services />
         <Testimonials />
+        <InstagramFeed />
         <Appointment />
         <Location />
       </main>
