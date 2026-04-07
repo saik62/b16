@@ -35,6 +35,7 @@ const Header = () => {
     { name: "About", id: "about" },
     { name: "Services", id: "services" },
     { name: "Testimonials", id: "testimonials" },
+    { name: "Instagram", id: "instagram" },
     { name: "Location", id: "location" }
   ];
 
