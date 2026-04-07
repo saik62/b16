@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "B18 Skin Clinic"
+version = "1.0.0"
+id = "artifacts/b18-skin-clinic"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 26204
+
+[services.development]
+run = "pnpm --filter @workspace/b18-skin-clinic run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/b18-skin-clinic", "run", "build" ]
+publicDir = "artifacts/b18-skin-clinic/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "26204"
+BASE_PATH = "/"

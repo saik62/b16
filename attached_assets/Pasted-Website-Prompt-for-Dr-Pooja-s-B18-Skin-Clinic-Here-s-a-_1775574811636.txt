@@ -1,0 +1,104 @@
+Website Prompt for Dr. Pooja's B18 Skin Clinic
+
+Here's a comprehensive brief you can give to a web developer or use with a website builder/AI tool:
+
+Project Overview
+
+Build a professional, modern website for Dr. Pooja's B18 Skin Clinic, a dermatology and cosmetology clinic in Guntur, Andhra Pradesh. The site should establish credibility, showcase services, and make booking easy.
+
+Key Information
+
+Business Details:
+• Name: Dr. Pooja's B18 Skin Clinic
+• Tagline: Best Dermatologist in Guntur
+• Specializations: Dermatology, Cosmetology, Trichology, Anti-Aging
+• Location: Amaravathi Rd, beside BVR Convention, opp. Axis Bank, Panduranga Nagar, Guntur, Andhra Pradesh 522034
+• Phone: +91 94417 89897
+• Hours: 10 AM – 9 PM (confirm days)
+• Instagram: @b18skinclinic
+• Facebook: Dr. Pooja's B18 Skin Clinic
+
+About Dr. Pooja:
+• MBBS, MD (DVL)
+• Board Certified Dermatologist
+• Specialized in advanced skin & hair care
+• 10,000+ happy clients
+
+Site Structure
+Pages to Include:
+Home
+   - Hero section with clinic name, tagline, and "Book Appointment" CTA
+   - Brief intro to Dr. Pooja with photo
+   - Key services (icon cards)
+   - Testimonial highlights
+   - Instagram feed embed
+   - Contact/location snippet
+
+About
+   - Dr. Pooja's credentials, experience, philosophy
+   - Clinic story and mission
+   - Professional photo(s)
+
+Services (with individual detail pages or expandable sections)
+   - Skin Treatments (acne, pigmentation, dull skin, psoriasis, vitiligo)
+   - Hair Treatments (PRP, hair loss solutions)
+   - Laser Treatments (hair removal, skin rejuvenation)
+   - Anti-Aging (Botox, fillers, thread lifts)
+   - Cosmetology (facials, chemical peels, permanent makeup)
+
+Gallery / Before & After
+   - Treatment results (with patient consent)
+   - Clinic photos
+
+Testimonials
+   - Pull from Google reviews
+   - Option for video testimonials
+
+Contact
+   - Address with embedded Google Map
+   - Phone (click-to-call)
+   - Contact form
+   - Hours of operation
+
+Book Appointment
+   - Online booking form (name, phone, concern, preferred date/time)
+   - Or integrate a scheduling tool (Calendly, Zoho Bookings, etc.)
+
+Integrations
+• Instagram Feed: Embed live feed from @b18skinclinic (use a widget like Elfsight, Smash Balloon, or native embed)
+• WhatsApp Button: Floating chat button linking to https://wa.me/919441789897
+• Google Reviews: Display or link to the 5.0 rating (72 reviews)
+• Google Maps: Embedded map on contact page
+• Facebook: Link in footer/social icons
+
+Design Direction
+• Style: Clean, clinical yet welcoming; modern medical aesthetic
+• Colors: Soft tones—white, light teal/aqua, blush pink, or lavender accents (skin-care feel)
+• Typography: Sans-serif, easy to read (e.g., Poppins, Montserrat, Open Sans)
+• Imagery: High-quality photos of the clinic, Dr. Pooja, and treatments; avoid stock photos where possible
+• Mobile-first: Must be fully responsive
+
+Functionality Requirements
+• Fast loading (optimized images)
+• SEO-friendly (meta titles, descriptions, alt text)
+• SSL certificate (HTTPS)
+• Click-to-call on mobile
+• Appointment form with email notifications
+• Analytics (Google Analytics or similar)
+
+Content Tone
+
+Professional but approachable. Emphasize expertise, trust, and results. Use phrases like:
+• "Your skin deserves expert care"
+• "Board-certified dermatologist"
+• "Personalized treatments for lasting results"
+• "10,000+ happy clients"
+
+Optional Enhancements
+• Blog section (skin care tips, treatment guides)
+• FAQ page
+• Multi-language support (English + Telugu)
+• Online payment for consultations
+• Patient portal for follow-ups
+
+Want me to draft the actual homepage copy, or generate a more detailed prompt for a specific website builder (like Wix, WordPress, Framer, or a no-code AI tool)?
